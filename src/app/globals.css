@@ -186,3 +186,13 @@ h1,h2,h3,h4{font-family:Georgia,serif}
 .hero-mark-frame img{display:block;width:65%;height:65%;object-fit:contain;filter:drop-shadow(0 8px 8px rgba(18,39,68,.1))}
 .brand img,.hero-mark-frame img{user-select:none;-webkit-user-drag:none}
 .fee-currency-note{margin:42px 0 26px;padding-top:16px;border-top:1px solid var(--border);font-size:.9rem;color:var(--copy)}
+.tuition-summary{margin:0}
+.tuition-summary div+div{margin-top:8px}
+.tuition-summary dt{color:var(--copy);font-size:.88rem;font-weight:400}
+.tuition-summary dd{margin:0;color:var(--navy);font-weight:700}
+.tuition-table-wrap{margin-bottom:24px}
+.tuition-table th:not(:first-child),.tuition-table td{text-align:right}
+.tuition-table td{white-space:nowrap}
+.tuition-table th[scope="row"]{background:white}
+.tuition-table .tuition-total>*{font-weight:700;color:var(--navy);border-top:1px solid var(--border)}
+@media(max-width:590px){.tuition-table th,.tuition-table td{padding:10px 8px;font-size:.88rem}}

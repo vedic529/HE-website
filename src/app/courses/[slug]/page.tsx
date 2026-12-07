@@ -3,6 +3,7 @@ import type {Metadata} from "next";
 import {notFound} from "next/navigation";
 import PageHero from "@/components/PageHero";
 import FeeCurrencyNote from "@/components/FeeCurrencyNote";
+import {TuitionTable} from "@/components/TuitionFees";
 import {courses} from "@/lib/data";
 
 export function generateStaticParams(){return courses.map(c=>({slug:c.slug}));}
@@ -51,16 +52,20 @@ export default async function CourseDetail({params}:{params:Promise<{slug:string
      <div><dt>Qualification</dt><dd>{c.title}</dd></div>
      <div><dt>AQF level</dt><dd>{c.level}</dd></div>
      <div><dt>Total credit points</dt><dd>{totalCreditPoints} credit points</dd></div>
-     <div><dt>Duration</dt><dd>{c.duration}</dd></div>
+     <div><dt>Duration</dt><dd>{c.durationYears} years</dd></div>
      <div><dt>Campus</dt><dd>Haymarket, Sydney <Link href="/contact#locations" className="text-link">Address and map ↗</Link></dd></div>
     </dl>
     <details className="course-accordion" id="entry-requirements" open>
      <summary>Entry requirements</summary>
      <div className="accordion-body"><p>Course-specific entry requirements have not yet been approved. This section needs:</p><ul><li>Minimum academic qualification and any prerequisite subjects</li><li>English language proficiency requirements and accepted evidence</li><li>Any selection criteria, age requirements and alternative entry pathways</li><li>Application documents and how eligibility will be assessed</li></ul><p><Link className="text-link" href="/admissions">Admissions information ↗</Link></p></div>
     </details>
-    <details className="course-accordion">
+    <details className="course-accordion" id="tuition-fees">
      <summary>Fees and payment details</summary>
-     <div className="accordion-body"><p><strong>Indicative fee:</strong> {c.fee}.</p><p>Payment schedule, other charges and refund information will be published before enrolment opens.</p><Link className="text-link" href="/admissions">Fees and admissions ↗</Link></div>
+     <div className="accordion-body">
+      <TuitionTable courses={[c]}/>
+      <p>Payment schedule, other charges and refund information will be published before enrolment opens.</p>
+      <Link className="text-link" href="/admissions#tuition-fees">Compare course fees ↗</Link>
+     </div>
     </details>
     <details className="course-accordion">
      <summary>Accreditation, AQF and student visa status</summary>

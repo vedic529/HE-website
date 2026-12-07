@@ -24,6 +24,7 @@ export const searchIndex:SearchEntry[]=[
  {title:"Bachelor credit and pathways",section:"Bachelor of Data Science",href:"/courses/bachelor-data-science#credit-and-pathways",keywords:"RPL articulation recognition prior learning"},
  {title:"Master credit and pathways",section:"Master of Data Science",href:"/courses/master-data-science#credit-and-pathways",keywords:"RPL articulation recognition prior learning"},
  {title:"Admissions and fees",section:"Study",href:"/admissions",keywords:"application fees"},
+ {title:"Tuition fees",section:"Admissions and fees",href:"/admissions#tuition-fees",keywords:"domestic international bachelor master annual per semester total tuition fees"},
  {title:"International student visas",section:"Admissions and fees",href:"/admissions#international-students",keywords:"CRICOS overseas authorisation"},
  {title:"Indicative student enrolments",section:"Admissions and fees",href:"/admissions#student-enrolments",keywords:"student numbers"},
  {title:"Student support",section:"Student life",href:"/support",keywords:"services assistance"},

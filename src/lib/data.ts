@@ -1,10 +1,8 @@
 import rawCourses from "@/data/courses.json";
 import rawPolicies from "@/data/policies.json";
-export type Unit = {code:string;name:string;creditPoints:number|null;period:string;kind:string};
-export type ElectiveOption={code:string;name:string;creditPoints:number|null;availableFor:string;kind:string};
-export type Course={slug:string;title:string;level:string;duration:string;fee:string;intro:string;overview:string[];structure:Unit[];electiveOptions:ElectiveOption[];accreditation:string;cricos:string};
 export type Policy={id:number;name:string;category:string;registerStatus:string;publicationStatus:string;url:string|null};
-export const courses = rawCourses as Course[];
+export const courses = rawCourses;
+export type Course = (typeof courses)[number];
 export const policies = rawPolicies as Policy[];
 export const campusAddress = "841 George St, Haymarket NSW 2000, Australia";
 export const legalName = "National Institute of Business and Technology Pty Ltd";
